@@ -234,12 +234,12 @@ select.pop.hot{color:var(--accent-ink);background-color:var(--accent-soft)}
 .strip{display:flex;flex-direction:column;gap:2px;min-width:0}
 .sday{display:grid;grid-template-columns:54px minmax(0,1fr);gap:0 14px;align-items:start;min-width:0;padding:6px 14px;margin-inline:-14px;border-radius:var(--r4);transition:background .2s}
 .sday.today{padding-block:12px;margin-bottom:8px;background:var(--bg2)}
-.sday.free{padding-block:2px}
+.sday.free:not(.today){padding-block:2px}
 .sdate{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:7px 0 6px;text-align:left;border-radius:var(--r1)}
 .sdate b{font-size:32px;font-weight:800;line-height:1;transition:color .2s}
 .sdate span{font-size:12px;font-weight:600;line-height:1.2;color:var(--fg2);white-space:nowrap}
 .sday.today .sdate b{color:var(--accent)} .sday.today .sdate span{color:var(--accent-ink)}
-.sday.free .sdate b{color:var(--fg4)} .sday.free .sdate span{color:var(--fg3)}
+.sday.free:not(.today) .sdate b{color:var(--fg4)} .sday.free:not(.today) .sdate span{color:var(--fg3)}
 .sday .calm{padding:8px 0 6px}
 .draghint{display:none;margin-top:8px;font-size:12.5px;color:var(--fg3)}
 @media (hover:hover) and (pointer:fine) and (min-width:761px){.draghint{display:block}}
